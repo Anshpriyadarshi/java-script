@@ -66,9 +66,9 @@
 // };
 // console.log(calculateDimentions(3))
 
-// Scope in js => Defines where we can access a variable.
-// 1. Global scope ~ in which variables and functions are accessible throughout the entire codebase.
-// 2. Function scope ~ declared inside a function are not accessible from outside.
+// // Scope in js => Defines where we can access a variable.
+// // 1. Global scope ~ in which variables and functions are accessible throughout the entire codebase.
+// // 2. Function scope ~ declared inside a function are not accessible from outside.
 
 // // globalk Scope example 
 // let name = "ansh";
@@ -88,7 +88,7 @@
 // myFunc();
 // console.log(name);
 
-// block scope => variables inside any curly braces {} that are not belonging to functions are in block scope 
+// // block scope => variables inside any curly braces {} that are not belonging to functions are in block scope 
 
 // if (true){
 //     let name = "ansh"; // block scope
@@ -105,8 +105,33 @@
 // };
 // outer();
 
+// // Example-1
+// let x = 5
+// function outer(){
+//     let y = 10;
+//     function inner(){
+//         let z=15;
+//         console.log(z);
+//         console.log(y);
+//         console.log(x);
+//     }
+//     inner()
+// }
+// outer();
 
+// // nested functions (with scope)
 
-
+// // Example-2
+// function funcA(){
+//     let p = 25;
+//     function funcB(){
+//         let q = 50;
+//         console.log(p);
+//         console.log(q);
+//     }
+//     funcB();
+//     console.log(q);
+// }
+// funcA();
 
 
