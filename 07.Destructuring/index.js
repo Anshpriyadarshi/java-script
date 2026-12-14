@@ -63,8 +63,14 @@
 // let {name:carName, year:yearOfRelease}=car;
 // console.log(carName,yearOfRelease)
 
-// Example 10
-
+// // Example 10
+// const user = {
+//     name:"Ansh1234",
+//     age:18,
+//     isAdmin:undefined
+// }
+// let {name, age=18,role="Guest",isAdmin=false}=user;
+// console.log(isAdmin,age,name)
 
 
 
