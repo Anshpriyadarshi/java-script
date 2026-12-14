@@ -27,7 +27,7 @@
 // let [m1=0,m2=0,m3=0]=marks;
 // console.log(m1,m2,m3)
 
-// swap variables ===========================================
+// //swap variables ===========================================
 
 // // Example 6
 // let maths=90;
@@ -35,14 +35,14 @@
 // [chem,maths]=[maths,chemistry];
 // console.log(maths,chemistry)
 
-// Rest operator ============================================
+// //Rest operator ============================================
 
 // // Example 7 
 // const student = ["ved","het","dev","aman","aditya"];
 // let [s1,s2,...lab3]=student;
 // console.log(lab3,s2,s1);
 
-// object destructuring ========================================
+// //object destructuring ========================================
 
 // // Example 8
 // const student = {
@@ -53,7 +53,7 @@
 // let {name,branch,age,address}=student;
 // console.log(name,age,branch ,address);
 
-// Rename the variables
+// //Rename the variables
 
 // // Example 9
 // const car = {
@@ -72,18 +72,16 @@
 // let {name, age=18,role="Guest",isAdmin=false}=user;
 // console.log(isAdmin,age,name)
 
+// //Destructuring in function parameters
 
-
-
-
-
-
-
-
-
-
-
-
-
+// // Example 11
+// function getInfo(age,user){
+//     console.log("The user",name, "is having an age",age)
+// }
+// const user ={
+//     name:"ayush",
+//     age:22
+// }
+// getInfo(user);
 
 
