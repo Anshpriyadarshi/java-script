@@ -211,32 +211,117 @@
 
 // practice Question ==================================/////////////////======================================
 
-const orders = [
-    {
-        orderId: 1,
-        products: [
-            { name: "Laptop", price: 50000, quantity: 1 },
-            { name: "Mouse", price: 500, quantity: 2 },
-        ],
-    },
-    {
-        orderId: 2,
-        products: [
-            { name: "Mobile", price: 20000, quantity: 2 },
-            { name: "Headphone", price: 2000, quantity: 1 },
-        ],
-    },
-];
+// const orders = [
+//     {
+//         orderId: 1,
+//         products: [
+//             { name: "Laptop", price: 50000, quantity: 1 },
+//             { name: "Mouse", price: 500, quantity: 2 },
+//         ],
+//     },
+//     {
+//         orderId: 2,
+//         products: [
+//             { name: "Mobile", price: 20000, quantity: 2 },  
+//             { name: "Headphone", price: 2000, quantity: 1 },
+//         ],
+//     },
+// ];
 
-let total = 0;
+// let total = 0;
 
-orders.forEach(function (order) {
-    order.products.forEach(function (product) {
-        total += product.price * product.quantity;
-    });
-});
+// orders.forEach(function (order) {
+//     order.products.forEach(function (product) {
+//         total += product.price * product.quantity;
+//     });
+// });
 
-console.log("Total Price:", total);
+// console.log("Total Price:", total);
 
+// ==================================================================
 
+// var students = [
+//     {name :"meera" , marks:88},
+//     {name :"kabir" , marks:76},
+//     {name :"ananya" , marks:92},
+// ];
+// let filteredStudents=[]
+// for(let i=0; i<students.length-1;i++){
+//     if(students[i].marks>=85){
+//         filteredStudents.push(students[i])
+//     }
+// }
+// console.log(filteredStudents)
+
+// =================================================================
+
+// const employee = [
+//     {name : "Rahul",salary:50000},
+//     {name : "Amit", marks:35000},
+//     {name : "priya",salary:75000},
+//     {name : "Neha", salary:45000},
+//     {name : "raj", salary:60000},
+//     {name : "simran", salary:90000},
+//     {name : "karan", salary:40000},
+// ];
+// let filteredEmployee=[]
+// for(let i=0;i<employee.length-1;i++){
+//     if(employee[i].salary>=60000){
+//         filteredEmployee.push(employee[i])
+//     }
+// }
+// console.log(filteredEmployee)
+
+// ==================================================================
+
+// let arr = [1,4,9,16,25];
+// arr.forEach((ele,idx,arr)=>{
+//     console.log("a square root => " + ele**(1/2))
+// })
+// =====================================================================
+
+// let prices = [100,200,300,250]
+// prices.forEach((ele, index, arr) => {
+//     arr[index] = ele - ele * 0.10
+// })
+// console.log(prices)
+
+// =======================================================================
+
+// 4. reduce()=> to perform an operation on each element of an arrey & return a single CSSMathValue;
+
+// Array.reduce((acc,curr,index,arrey)=>{
+//     // code
+// })
+
+// ====================================================================
+
+// let arr =[10,20,30];
+// let sum = arr.reduce((acc, curr)=>{
+//     return acc+curr;         //0+10=>10, 10+20=>30, 30+30=>60
+// },0);
+// console.log(sum)
+
+// =====================================================================
+
+// let nums = [77,66,99,88];
+// let max=nums.reduce((acc,curr)=>{
+//     return curr>acc ? surr : acc; //A:77,77 => 77 | B:77,66 => 77 | c:77,99 => 99
+// },nums[0]);
+// console.log(max)
+
+// =========================================================================
+
+// let studentName = "krishnakant";
+// let studentArr=studentName.split('');
+// // console.log(studentArr)
+// let freqObj=studentArr.reduce((acc, curr, index, arr)=>{
+// if(acc[curr]==undefined){
+//     acc[curr]=1
+// }else{
+//     acc[curr]++;
+// }
+// return acc;
+// }, {})
+// console.log(freqObj)
 
