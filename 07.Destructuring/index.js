@@ -85,3 +85,62 @@
 // getInfo(user);
 
 
+// // template literals(Backticks``)=> provide a way to write the string.===============================
+
+// // 1. insert variable(interpolation)=>
+// let name ="ansh"
+// let city ="patna"
+// console.log(`the student ${name} is from ${city}.`)
+
+// // 2.insert the expression ===========================================================================
+// let m1 = 90;
+// let m2 = 95;
+// let total = m1+m2;
+// console.log(`the student gets the total marks as ${total}`)
+
+// // example 2
+// let m1 = 90;
+// let m2 = 95;
+// console.log(`the student gets the total marks as ${m1+m2} & avg marks ${m1+m2/2}`)
+
+// // 3.multiline literals ==================================================================================
+
+// with \n
+// console.log("hi guys,\ngood afternoon!")
+
+// // without \n 
+// console.log(`hii guys
+//     i am ansh `)
+
+// // 4.HTML templete ===========================================================================================
+
+// let heading = `<h2>hello <em style="color:red">folks</em></h2>`
+// document.body.innerHTML=heading;
+
+
+// let data=[
+//     {name:"Nike shoes", price:10000},
+//     {name:"adidas", price:2000}
+// ]
+// let productCard = `<div style="border:3px solid; width:30vw">
+//         <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+//         <h3>product Name:${product.name}</h3>
+//         <p>price:${product.price}</p>
+//         <button>Add to cart</button>
+//     </div>`
+// document.body.innerHTML = productCard;
+
+// // 5.ternary operator =====================================================================================
+// let marks = 35;
+// console.log(`the student is ${marks>=35 ? "passed" : "failed"}`)
+
+// // 6.object and arrays
+// let student = {
+//     name :"ansh",
+//     marks : 89,
+//     address : {
+//         city:"kalol"
+//     }
+// }
+// console.log(`the student ${student.name} is from ${student.address["city"]} & getting the marks ${student.marks}`)
+
