@@ -144,3 +144,96 @@
 // }
 // console.log(`the student ${student.name} is from ${student.address["city"]} & getting the marks ${student.marks}`)
 
+// //spread & rest operators ====================================================================================
+
+// //spread = copy the arr & object ; in function calling
+// //rest = destructuring of arr & object ; in function params;
+
+// //spread operator with arr 
+// //a. copy the arr =>
+
+// let subject = ["HTML","CSS","JS"];
+// let techStacks = [...subject]
+// console.log(subject,techStacks);
+
+// // b. merge the arr =>
+// let arr1 = [2,3,5];
+// let arr2 = [13,11,17,19];
+// let mergedArr=[...arr1,...arr2];
+// console.log(mergedArr)
+
+// // c. Add Elements =>
+
+//     let fruits = ['apple','banana','kiwi'];
+//     fruits = ["Coconut",...fruits,"orange"]
+//     console.log(fruits)
+
+// // string => Array 
+
+// let studentName="krishnakant";
+// // console.log(studentName.split(''))
+// let studentNameArr=[...studentName];
+// console.log(studentNameArr)
+
+
+// // 2nd part => SPREAD WITH OBJECT 
+
+// // a) copy the object 
+// let user ={
+//     name:"shantosh",
+//     age:20,
+//     isRegistered:true
+// }
+// let profile = {...user}
+// console.log(profile,user)
+
+// // b) merge object 
+// let user ={name:"Sam"}
+// let info ={age:21,city:"kalol",college:"SU"}
+// let userInfo={...user,...info};
+// console.log(userInfo)
+
+// // c) add or overwrite properties 
+// let studentInfo={
+//     name:"suraj",
+//     age:20,
+//     city:"kalol",
+//     age:22
+// }
+// studentInfo["name"] = "sunil";
+// console.log(studentInfo)
+
+// // d) in function call =>
+
+// const getResult=(m1,m2,m3)=>{
+//     console.log(`the students get a marks as ${marks.join(", ")}`)
+// }
+// let marks =[90,98,95];
+// getResult(...marks)
+
+// //3rd = Rest operator
+
+// //a) in arr destructuring
+
+// let students = ["Daksh","Dev","tarang","Harsh","om"];
+// let [s1,s2,s3,...others]=students;
+// console.log(others,s1,s2,s3)
+
+// // A] property shorthand
+// let name ="Ansh";
+// let age=19;
+// let city= "Ahmedabad";
+
+// const student = {name,age,city}
+// console.log(student)
+
+// let username = "Ansh"
+// let age =19;
+// let address="kalol,Gandhinagar"
+// const user={
+//     name:username,
+//     age,
+//     city:address.split(",")[0]
+// }
+// console.log(user)
+
