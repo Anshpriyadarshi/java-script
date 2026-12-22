@@ -162,21 +162,52 @@
 
 // //method overriding ===============================================================================
 
-class Animal {
-    makeSound() {
-        console.log("animal makes sound");
-    }
-}
-class Dog extends Animal {
-    makeSound() {
-        console.log("Dog Barks!");
-    }
-}
-class Cat extends Animal {
-    makeSound() {
-        console.log("Cat Sounds Meow!");
-    }
-}
-let cat = new Cat(); // Corrected to use uppercase 'C'
-cat.makeSound(); // Calls Cat's makeSound method
-new Dog().makeSound(); // Calls Dog's makeSound method
+// // Question 1
+// class Animal {
+//     makeSound() {
+//         console.log("animal makes sound");
+//     }
+// }
+// class Dog extends Animal {
+//     makeSound() {
+//         console.log("Dog Barks!");
+//     }
+// }
+// class Cat extends Animal {
+//     makeSound() {
+//         console.log("Cat Sounds Meow!");
+//     }
+// }
+// let cat = new Cat(); // Corrected to use uppercase 'C'
+// cat.makeSound(); // Calls Cat's makeSound method
+// new Dog().makeSound(); // Calls Dog's makeSound method
+
+// // Question 2
+// class Payment {
+//     processPayment() {
+//         console.log("Process of payment");
+//     }
+// }
+// class UPI extends Payment {
+//     constructor() {
+//         super(); // Call the parent class constructor
+//         this.processPayment(); // Call the processPayment method
+//         console.log("Payment method by UPI");
+//     }
+// }
+// class CreditCard extends Payment {
+//     processPayment() {
+//         super.processPayment(); // Call the parent class method
+//         console.log("Payment Method Credit Card");
+//     }
+// }
+// let m1 = new Payment();
+// let m2 = new UPI();
+// m1.processPayment();
+// m2.processPayment();
+// new CreditCard().processPayment();
+
+
+
+
+
