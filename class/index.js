@@ -142,4 +142,21 @@
 
 // // super keyword => call the parent constructor =================================================
 
+// class person{
+//     constructor(name , age){
+//         this.name = name;
+//         this.age = age;
+//     }
+//     greet(){
+//         console.log(`Hi I am ${this.name}`)
+//     }
+// }                                                //parent to child inheritence => person to student by extend
+// class student extends person{
+//     constructor(name,age,marks){
+//         super(name,age);
+//         this.marks = marks;
+//     }
+// }
+// let s1 = new student("Ansh",20,90)
+// console.log(s1.marks)
 
