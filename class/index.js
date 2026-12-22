@@ -160,3 +160,23 @@
 // let s1 = new student("Ansh",20,90)
 // console.log(s1.marks)
 
+// //method overriding ===============================================================================
+
+class Animal {
+    makeSound() {
+        console.log("animal makes sound");
+    }
+}
+class Dog extends Animal {
+    makeSound() {
+        console.log("Dog Barks!");
+    }
+}
+class Cat extends Animal {
+    makeSound() {
+        console.log("Cat Sounds Meow!");
+    }
+}
+let cat = new Cat(); // Corrected to use uppercase 'C'
+cat.makeSound(); // Calls Cat's makeSound method
+new Dog().makeSound(); // Calls Dog's makeSound method
