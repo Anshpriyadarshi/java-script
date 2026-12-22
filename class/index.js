@@ -268,3 +268,21 @@
 // console.log(new Employee("Vikarant", 45, 101, 120000).name)
 // console.log(new Manager("Vikam", 45, 101, 120000).name)
 
+// // Ex 3
+// class Shape {
+//     calculateArea() {
+//         console.log("Calculating the area")
+//     }
+// }
+// class Circle extends Shape {
+//     calculateArea(r) {
+//         return Math.PI * (r ** 2)
+//     }
+// }
+// class Rectangle extends Shape {
+//     calculateArea(l, b) {
+//         return l * b
+//     }
+// }
+// console.log(new Circle().calculateArea(5), "cm^2")
+// console.log(new Rectangle().calculateArea(7,8),"m^2")
