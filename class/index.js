@@ -222,7 +222,25 @@
 // }
 // new EmailNotifications().send()
 
+// // MultiLevel Inheritance =======================================================================
 
+class Person {
+    info() {
+        console.log("Hi, I am Person");
+    }
+}
+class Employee extends Person {
+    details() {
+        console.log("Hi, I am Employee");
+    }
+}
+
+class MAnager extends Employee {
+    introduce() {
+        console.log("Hi, I am Personi");
+    }
+}
+new MAnager().info()   
 
 
 
