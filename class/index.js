@@ -224,23 +224,47 @@
 
 // // MultiLevel Inheritance =======================================================================
 
-class Person {
-    info() {
-        console.log("Hi, I am Person");
-    }
-}
-class Employee extends Person {
-    details() {
-        console.log("Hi, I am Employee");
-    }
-}
+// // Ex 1
 
-class MAnager extends Employee {
-    introduce() {
-        console.log("Hi, I am Personi");
-    }
-}
-new MAnager().info()   
+// class Person {
+//     info() {
+//         console.log("Hi, I am Person");
+//     }
+// }
+// class Employee extends Person {
+//     details() {
+//         console.log("Hi, I am Employee");
+//     }
+// }
 
+// class MAnager extends Employee {
+//     introduce() {
+//         console.log("Hi, I am Personi");
+//     }
+// }
+// new MAnager().info()   
 
+// // Ex 2
+
+// class Person {
+//     constructor(name, age) {
+//         this.name = name;
+//         this.age = age;
+//     }
+// }
+// class Employee extends Person {
+//     constructor(name, age, employeeId, salary) {
+//         super(name, age)
+//         this.employeeId = employeeId;
+//         this.salary = salary;
+//     }
+// }
+// class Manager extends Employee {
+//     constructor(name, age, employeeId, salary, teamSize) {
+//         super(name, age, employeeId, salary)
+//         this.teamSize = teamSize;
+//     }
+// }
+// console.log(new Employee("Vikarant", 45, 101, 120000).name)
+// console.log(new Manager("Vikam", 45, 101, 120000).name)
 
