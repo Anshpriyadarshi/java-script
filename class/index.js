@@ -207,6 +207,21 @@
 // m2.processPayment();
 // new CreditCard().processPayment();
 
+// // Single inheritance============================================================================
+
+// class Notifications {
+//     send() {
+//         console.log("Notifications processing ... ")
+//     }
+// }
+// class EmailNotifications extends Notifications {
+//     send() {
+//         super.send()
+//         console.log("Email notification send ...! ")
+//     }
+// }
+// new EmailNotifications().send()
+
 
 
 
