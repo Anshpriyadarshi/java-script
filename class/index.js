@@ -91,32 +91,55 @@
 // s1.greet()
 
 
-// Question 1 
-class Bankaccount{
-    constructor(accountHolder,balance){
-        this.accountHolder = accountHolder;
-        this.balance = balance;
-    }
-    deposit(amount){
-        this.balance+=amount;
-        // console.log(`Add money ${this.amount}`)
-    }
-    withdraw(amount){
-        if (this.balance>0 && amount <=this.balance){
-            this.balance-=amount;
-        }else{
-            console.log("Insufficient Balance")
-        }
-    }
-    checkBalance(){
-        return this.balance;
-    }
-}
-let bankAcc1 = new Bankaccount("vinod", 50000);
-console.log(bankAcc1.accountHolder,bankAcc1.balance);
-bankAcc1.deposit(5000);                    //Method 1
-// console.log(bankAcc1.balance)           
-console.log(bankAcc1.checkBalance());      //Method 2
-bankAcc1.withdraw(10000);
-console.log(bankAcc1.checkBalance());      
+// // Question 1 
+// class Bankaccount{
+//     constructor(accountHolder,balance){
+//         this.accountHolder = accountHolder;
+//         this.balance = balance;
+//     }
+//     deposit(amount){
+//         this.balance+=amount;
+//         // console.log(`Add money ${this.amount}`)
+//     }
+//     withdraw(amount){
+//         if (this.balance>0 && amount <=this.balance){
+//             this.balance-=amount;
+//         }else{
+//             console.log("Insufficient Balance")
+//         }
+//     }
+//     checkBalance(){
+//         return this.balance;
+//     }
+// }
+// let bankAcc1 = new Bankaccount("vinod", 50000);
+// console.log(bankAcc1.accountHolder,bankAcc1.balance);
+// bankAcc1.deposit(5000);                    //Method 1
+// // console.log(bankAcc1.balance)           
+// console.log(bankAcc1.checkBalance());      //Method 2
+// bankAcc1.withdraw(10000);
+// console.log(bankAcc1.checkBalance());      
+
+// // Question 2 
+// class vehicle{
+//     constructor(brand,model){
+//         this.brand = brand;
+//         this.model = model;
+//     }
+//     start(){
+//         console.log("vehicle Started!")
+//     }
+// }
+// class car extends vehicle{
+//     drive(){
+//         console.log("Driver is driving a car")
+//     }
+// }
+// let car1 = new car("Rubicon","Mahindra");
+// console.log(car1.brand,car1.model)        // from parent
+// car1.start()                              // from parent
+// car1.drive()                              // from child's own method
+
+// // super keyword => call the parent constructor =================================================
+
 
